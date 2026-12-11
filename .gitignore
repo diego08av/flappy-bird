@@ -1,0 +1,19 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Configurações locais do VSCode
+.vscode/
+
+# Arquivos de compilação do PyInstaller
+build/
+dist/
+*.spec
+
+# Dados locais do jogo
+/data/
